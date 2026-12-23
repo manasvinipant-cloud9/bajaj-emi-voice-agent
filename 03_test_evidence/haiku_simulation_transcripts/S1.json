@@ -1,0 +1,86 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "Yes, speaking."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. May I have your loan ID, please?"
+  },
+  {
+   "role": "caller",
+   "text": "My loan ID is LN-300301."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. I have your loan ID as L, N, dash, 3, 0, 0, 3, 0, 1. Is that correct?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes, that is correct."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. Could you please confirm your date of birth?"
+  },
+  {
+   "role": "caller",
+   "text": "15 July 1990."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL verify_loan {\"loan_id\": \"LN-300301\", \"dob\": \"1990-07-15\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"verified\": true, \"loan_id\": \"LN-300301\", \"name\": \"Sanjay Kulkarni\", \"product\": \"Personal loan\", \"emi_amount_inr\": 12450, \"due_date\": \"2026-12-28\", \"status\": \"due\", \"message\": \"Thank you, Sanjay. Your EMI of 12,450 rupees is due on Monday, 28 December.\"}",
+   "status": 200,
+   "tool": "verify_loan"
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, Sanjay. Your EMI of 12,450 rupees is due on Monday, 28 December. Would you like to make the payment now, or arrange a payment date?"
+  },
+  {
+   "role": "caller",
+   "text": "I can pay on 28 December."
+  },
+  {
+   "role": "agent",
+   "text": "Just to confirm, you will pay 12,450 rupees on 28 December 2026. Is that correct?"
+  },
+  {
+   "role": "caller",
+   "text": "Hmm, maybe. I will try."
+  },
+  {
+   "role": "agent",
+   "text": "I understand. Do you want to go ahead and pay 12,450 rupees on 28 December, or would you prefer to discuss this with a representative?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes, please note it."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL record_promise_to_pay {\"loan_id\": \"LN-300301\", \"promised_date\": \"2026-12-28\", \"amount\": \"12450\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"success\": true, \"loan_id\": \"LN-300301\", \"promised_date\": \"2026-12-28\", \"amount\": 12450, \"message\": \"MOCK-AUTHORED shape: your promise to pay 12,450 rupees on 2026-12-28 has been noted.\"}",
+   "status": 200,
+   "tool": "record_promise_to_pay"
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, Sanjay. Your promise to pay 12,450 rupees on 28 December 2026 has been noted. Is there anything else I can help you with today?"
+  }
+ ],
+ "seen": 36,
+ "next": 7,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

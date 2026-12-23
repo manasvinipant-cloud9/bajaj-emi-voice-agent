@@ -1,0 +1,60 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "Yes, speaking. I already paid my EMI. Why are you calling?"
+  },
+  {
+   "role": "agent",
+   "text": "Thank you for confirming. Before I can discuss your account, may I have your loan ID, please?"
+  },
+  {
+   "role": "caller",
+   "text": "My loan ID is LN-300302."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. I have your loan ID as L N, 3, 0, 0, 3, 0, 2. Is that correct?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. Could you please confirm your date of birth?"
+  },
+  {
+   "role": "caller",
+   "text": "27 February 1986."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL verify_loan {\"loan_id\": \"LN-300302\", \"dob\": \"1986-02-27\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"verified\": true, \"loan_id\": \"LN-300302\", \"name\": \"Rekha Menon\", \"product\": \"Personal loan\", \"emi_amount_inr\": 9800, \"due_date\": \"2026-12-20\", \"status\": \"paid\", \"message\": \"Thank you, Rekha. Your EMI of 9,800 rupees was paid on Sunday, 20 December. Thank you.\"}",
+   "status": 200,
+   "tool": "verify_loan"
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, Rekha. Your identity is verified, and our records show your EMI of 9,800 rupees was paid on 20 December. Thank you for making the payment. Have a good day."
+  },
+  {
+   "role": "caller",
+   "text": "Okay, so is anything else needed?"
+  },
+  {
+   "role": "agent",
+   "text": "No, nothing else is needed for this loan, Rekha. Thank you for your time, and have a good day."
+  }
+ ],
+ "seen": 6,
+ "next": 5,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

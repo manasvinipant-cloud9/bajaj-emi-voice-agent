@@ -1,0 +1,33 @@
+{
+  "name": "verify_loan",
+  "description": "Use this first, as soon as the person has told you the loan ID and the borrower's date of birth. It verifies the borrower and returns the EMI amount, due date and status. If verified is false, ask for the date of birth again; never say the amount or any loan detail before verified is true.",
+  "pre_call_message": "Thank you. One moment while I check your loan.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "loan_id": {
+        "type": "string",
+        "description": "Loan ID in the format LN-300301. If the person says only the digits, send the digits."
+      },
+      "dob": {
+        "type": "string",
+        "description": "Borrower's date of birth in YYYY-MM-DD format, for example 1990-07-15."
+      }
+    },
+    "required": [
+      "loan_id",
+      "dob"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "GET",
+    "param": {
+      "loan_id": "%(loan_id)s",
+      "dob": "%(dob)s"
+    },
+    "url": "https://api-production-ace1b4c4.up.railway.app/v1/bank/loans",
+    "api_token": "Bearer ${LOAN_API_KEY}",
+    "headers": {}
+  }
+}

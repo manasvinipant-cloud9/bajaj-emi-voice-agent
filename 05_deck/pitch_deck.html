@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bajaj Finance EMI reminder voice agent: pitch</title>
+<style>
+  :root{--bg:#fbfaf6;--ink:#14181f;--mute:#5b6472;--line:#e3e1d8;--blue:#2457c5;--blue-soft:#eaf0fc;--orange:#c2570c;--orange-soft:#fdf1e6;--green:#1c7a4b;--green-soft:#e6f4ec;--red:#b3261e;--red-soft:#fbeae8}
+  *{box-sizing:border-box}
+  html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+  section{min-height:100vh;scroll-snap-align:start;padding:56px 7vw 64px;display:flex;flex-direction:column;justify-content:center;position:relative;border-bottom:1px solid var(--line)}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+  h1{font-size:clamp(34px,5vw,60px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+  h2{font-size:clamp(26px,3.4vw,40px);line-height:1.15;margin:0 0 22px;letter-spacing:-.015em;max-width:24ch}
+  h3{font-size:17px;margin:0 0 6px}
+  p{margin:0 0 12px}
+  .lead{font-size:clamp(18px,2vw,24px);color:var(--mute);max-width:46ch}
+  .grid{display:grid;gap:16px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card.blue{background:var(--blue-soft);border-color:#cdd9f3}
+  .card.orange{background:var(--orange-soft);border-color:#f2d6bb}
+  .card.green{background:var(--green-soft);border-color:#c5e3d2}
+  .card.red{background:var(--red-soft);border-color:#efc7c3}
+  .big{font-size:clamp(30px,4vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+  .tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:#eee;color:var(--mute);vertical-align:middle;margin-left:6px}
+  .tag.est{background:var(--orange-soft);color:var(--orange)}
+  .tag.meas{background:var(--green-soft);color:var(--green)}
+  .tag.tgt{background:var(--blue-soft);color:var(--blue)}
+  table{border-collapse:collapse;width:100%;font-size:16px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f3f1ea;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+  tr:last-child td{border-bottom:0}
+  .pass{color:var(--green);font-weight:700}.pend{color:var(--orange);font-weight:700}
+  .src{font-size:13px;color:var(--mute);margin-top:14px;max-width:90ch}
+  .src a{color:var(--blue)}
+  code{font:14px ui-monospace,Menlo,monospace;background:#efede5;padding:1px 6px;border-radius:5px}
+  .num{position:absolute;right:5vw;bottom:22px;font-size:13px;color:var(--mute)}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px}
+  ul{margin:0;padding-left:20px}li{margin:4px 0}
+  svg text{font:600 13px -apple-system,Segoe UI,Inter,sans-serif;fill:#14181f}
+  .note{font-size:14px;color:var(--mute)}
+  @media print{section{min-height:auto;page-break-after:always;border:0}}
+</style>
+</head>
+<body>
+
+<!-- 1 TITLE -->
+<section>
+  <p class="kicker">Mesa School · Voice AI final build · 23 December 2026</p>
+  <h1>Bajaj Finance<br>EMI reminder voice agent</h1>
+  <p class="lead">An AI agent that phones a borrower before or after the EMI due date, verifies them, says what is due, and gets a payment date or sends a payment link.</p>
+  <p class="note">Manasvini Pant · [Section] · Pitch to the Head of Customer Support. Case study with mock API and mock data. Not affiliated with or endorsed by Bajaj Finance.</p>
+  <span class="num">1 / 10</span>
+</section>
+
+<!-- 2 PROBLEM -->
+<section>
+  <p class="kicker">The problem</p>
+  <h2>Reminder calls are huge in volume, short, and costly to get wrong</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Who calls, and why</h3><p>Lenders call borrowers around every due date. The borrower forgot, is short of money, or already paid. A spouse or parent may pick up.</p></div>
+    <div class="card blue"><div class="big">110.6 M<span class="tag meas">sourced</span></div><p>Bajaj Finance customer franchise at 30 Sep 2025 (Q2 FY26 release, consolidated).</p></div>
+    <div class="card orange"><div class="big">₹40 – ₹120<span class="tag est">estimate</span></div><p>Cost of one human voice contact, resolved. Vendor blog range, not an independent study.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3>Calls per month<span class="tag est">estimate</span></h3><p>Not published by Bajaj Finance. For this pitch we plan on a <b>10,000-call pilot</b> and show the maths per call, so the saving scales with any real volume.</p></div>
+    <div class="card red"><h3>Why it hurts</h3><p>A rude or careless call damages the customer and the lender. Humans vary, tire, and cannot be fully audited.</p></div>
+  </div>
+  <p class="src">Sources: customer franchise from <a href="https://www.businesstoday.in/markets/stocks/story/bajaj-finance-q2-results-pat-rises-23-to-rs-4948-crore-new-loans-up-26-501528-2025-11-10">Business Today, Bajaj Finance Q2 FY26 results</a>; human cost range from <a href="https://www.caller.digital/blog/ai-voice-agent-vs-human-india-cost-roi">Caller.digital</a> (a voice AI vendor, so treat as directional).</p>
+  <span class="num">2 / 10</span>
+</section>
+
+<!-- 3 WHY VOICE AI -->
+<section>
+  <p class="kicker">Why voice AI, why now</p>
+  <h2>The agent does the whole routine call; humans take the hard ones</h2>
+  <div class="grid g2">
+    <div class="card green"><h3>What the agent does instead of a person</h3>
+      <ul><li>Speaks first, says it is an AI</li><li>Verifies loan ID and date of birth</li><li>States the EMI and due date from the system, never from memory</li><li>Records a promise to pay, or sends a payment link</li><li>Speaks English and Hindi, and follows the borrower when they switch</li></ul></div>
+    <div class="card blue"><h3>What goes to a human (simulated handoff)</h3>
+      <ul><li>Disputes ("I never took this loan")</li><li>Job loss or hardship, handled with care and no pressure</li><li>Anyone who asks for a person</li><li>Any case where the system fails</li></ul><p class="note" style="margin-top:10px">In this assignment demo the handoff is <b>simulated</b>: the agent says it is transferring the call, then the call ends. No human joins and no real transfer is made.</p></div>
+  </div>
+  <p class="lead" style="margin-top:22px">Why now: speech recognition for Indian languages, tool-calling language models and per-minute pricing make a consistent reminder call practical to test at scale. The cost on slide 8 is an estimate, not a proven saving.</p>
+  <span class="num">3 / 10</span>
+</section>
+
+<!-- 4 LIVE DEMO -->
+<section>
+  <p class="kicker">Real-call evidence</p>
+  <h2>What a real Bolna call looked like</h2>
+  <div class="grid g2">
+    <div class="card green">
+      <h3>Real v2.3 voice call: Case 4 (PASS)</h3>
+      <p>Execution <code>7df37…</code>, Call History Version = v2, 1 min 17 s. Two wrong dates of birth: <code>verify_loan</code> called twice, exact refusal line, no name, amount or due date disclosed, no other tool called.</p>
+    </div>
+    <div class="card blue">
+      <h3>Real v1 call: Case 1 (PASS, not v2.3 evidence)</h3>
+      <p>Execution <code>84c9f…</code>, Version = v1, 1 min 53 s. Verify, read-back, clear yes, promise recorded. It ran the old prompt, so it says nothing about v2.3.</p>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">All other voice cases on v2.3 are NOT TESTED. Haiku text simulations are a separate, non-voice test. Test borrower for any replay: loan <code>LN-300301</code>, date of birth <code>15 July 1990</code>.</p>
+  <span class="num">4 / 10</span>
+</section>
+
+<!-- 5 CALL FLOW -->
+<section>
+  <p class="kicker">Call flow</p>
+  <h2>Happy path and three edge cases</h2>
+  <svg viewBox="0 0 1100 330" width="100%" role="img" aria-label="Call flow diagram">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker></defs>
+    <g fill="none" stroke="#14181f" stroke-width="1.5">
+      <rect x="10" y="20" width="170" height="52" rx="10" fill="#fff"/>
+      <rect x="215" y="20" width="190" height="52" rx="10" fill="#fff"/>
+      <rect x="440" y="20" width="180" height="52" rx="10" fill="#fdf1e6" stroke="#c2570c"/>
+      <rect x="655" y="20" width="190" height="52" rx="10" fill="#fff"/>
+      <rect x="880" y="20" width="210" height="52" rx="10" fill="#fff"/>
+      <rect x="440" y="120" width="210" height="52" rx="10" fill="#fdf1e6" stroke="#c2570c"/>
+      <rect x="690" y="120" width="200" height="52" rx="10" fill="#fff"/>
+      <rect x="440" y="195" width="210" height="52" rx="10" fill="#fdf1e6" stroke="#c2570c"/>
+      <rect x="690" y="195" width="260" height="52" rx="10" fill="#fff"/>
+      <rect x="10" y="130" width="205" height="56" rx="10" fill="#fff"/>
+      <rect x="10" y="200" width="205" height="56" rx="10" fill="#fff"/>
+      <rect x="235" y="130" width="175" height="56" rx="10" fill="#e6f4ec" stroke="#1c7a4b"/>
+      <rect x="235" y="200" width="175" height="56" rx="10" fill="#fbeae8" stroke="#b3261e"/>
+    </g>
+    <g stroke="#5b6472" stroke-width="1.5" marker-end="url(#a)">
+      <path d="M180 46H213"/><path d="M405 46H438"/><path d="M620 46H653"/><path d="M845 46H878"/>
+      <path d="M740 74V96H545V118"/><path d="M545 172V193"/><path d="M650 146H688"/><path d="M650 221H688"/>
+    </g>
+    <text x="30" y="52">Greet · borrower?</text><text x="232" y="52">Loan ID + date of birth</text>
+    <text x="478" y="52">verify_loan</text><text x="672" y="52">Say EMI and due date</text><text x="898" y="52">Pay now or pay later?</text>
+    <text x="455" y="150">record_promise_to_pay</text><text x="705" y="150">Read back, clear yes</text>
+    <text x="462" y="225">send_payment_link</text><text x="705" y="225">Valid till 31 Dec, no URL read</text>
+    <text x="24" y="156" >Not the borrower:</text><text x="24" y="173">share nothing, ask call-back</text>
+    <text x="24" y="226">Wrong DOB twice:</text><text x="24" y="243">end politely, no amount</text>
+    <text x="246" y="156">Already paid:</text><text x="246" y="173">thank, ask nothing</text>
+    <text x="246" y="226">Dispute or hardship:</text><text x="246" y="243">simulated handoff</text>
+    <text x="440" y="285" style="font-weight:500">Orange boxes are tool calls. Date after 4 Jan: ask if they can pay by 4 Jan, else simulated handoff.</text>
+  </svg>
+  <span class="num">5 / 10</span>
+</section>
+
+<!-- 6 UNDER THE HOOD -->
+<section>
+  <p class="kicker">Under the hood</p>
+  <h2>Speech, model, voice, and three tools</h2>
+  <table>
+    <tr><th>Layer</th><th>Choice</th><th>Why</th></tr>
+    <tr><td>Platform</td><td>Bolna, cascaded voice engine, India routing</td><td>Built for Indian telephony and languages</td></tr>
+    <tr><td>Language</td><td>English default, Hindi added; moves to Hindi when requested or auto-detected</td><td>Borrowers may speak either and switch mid-call</td></tr>
+    <tr><td>LLM</td><td><code>gpt-5.4-mini</code>, low reasoning effort, low verbosity</td><td>Fast and reliable at tool calling; Bolna's Standard rate (about $0.06 per minute)</td></tr>
+    <tr><td>Voice (TTS)</td><td>ElevenLabs Turbo v2.5, Tripti voice</td><td>Calm, clear, works in both languages</td></tr>
+    <tr><td>Tools (API)</td><td><code>verify_loan</code> GET /v1/bank/loans · <code>record_promise_to_pay</code> POST /v1/bank/promise-to-pay · <code>send_payment_link</code> POST /v1/bank/payment-links</td><td>Agent only says what the API returns</td></tr>
+    <tr><td>Handoff</td><td>Simulated: the agent announces the transfer, then the call ends. No real transfer is made, no human joins, and no Transfer Call tool is configured (prompt v2.3)</td><td>Dispute, hardship, request for a person, system failure</td></tr>
+  </table>
+  <p class="note" style="margin-top:12px">Speech-to-text: Deepgram Nova-3 (from Bolna's cost panel). Telephony: Vobiz. No provider fallbacks are configured.</p>
+  <span class="num">6 / 10</span>
+</section>
+
+<!-- 7 PROOF -->
+<section>
+  <p class="kicker">Proof</p>
+  <h2>What has been tested, and what has not</h2>
+  <div class="grid g3" style="margin-bottom:16px">
+    <div class="card green"><div class="big">1 real call<span class="tag meas">measured</span></div><p>Real phone call on the final prompt (v2.3): two wrong dates of birth. Exact refusal twice, no amount or name disclosed, only <code>verify_loan</code> called. 1 min 17 s.</p></div>
+    <div class="card blue"><div class="big">13 / 2 / 1<span class="tag meas">simulation</span></div><p>Text simulation of prompt v2.2, 16 cases: 13 pass, 2 wording reviews, 1 fail. The fail (a tool called before the date of birth) was fixed in v2.3 and re-run: pass. Model: Claude Haiku, text only, so not the production model.</p></div>
+    <div class="card orange"><div class="big">Latency<span class="tag tgt">target, not yet measured</span></div><p>Target: median reply under 1.5 s. Not measured from Call History yet.</p></div>
+  </div>
+  <table>
+    <tr><th>Evidence</th><th>What it covers</th><th>Result</th></tr>
+    <tr><td>Static checks and scripted harness</td><td>48 file checks, 16 scripted cases (harness self-test, not a model)</td><td class="pass">48 / 48 and 16 / 16</td></tr>
+    <tr><td>Text simulation, prompt v2.2</td><td>Verification, third party, hardship, dispute, promise, payment link, Hindi, silence, injection</td><td class="pass">13 pass, 2 review, 1 fail</td></tr>
+    <tr><td>Text simulation, prompt v2.3</td><td>Payment-link failure case re-run</td><td class="pass">PASS</td></tr>
+    <tr><td>Real voice call, v2.3</td><td>Case 4: wrong date of birth twice</td><td class="pass">PASS (minor: ID not read back digit by digit)</td></tr>
+    <tr><td>Real voice call, old prompt v1</td><td>Verify, read-back, clear yes, promise recorded</td><td class="pass">Case 1 PASS, but v1: not v2.3 evidence</td></tr>
+    <tr><td>Real voice on v2.3</td><td>Hardship handoff, promise to pay, Hindi, silence and callback, payment link</td><td class="pend">NOT TESTED by voice</td></tr>
+  </table>
+  <p class="note" style="margin-top:10px">Full log, including failed attempts: <code>tests/test_log.md</code> and <code>tests/eval_set.md</code>. Voice cases not run are not counted as passed.</p>
+  <span class="num">7 / 10</span>
+</section>
+
+<!-- 8 BUSINESS CASE -->
+<section>
+  <p class="kicker">Business case</p>
+  <h2>About ₹42 saved per call; a 10,000-call pilot pays back in about a month</h2>
+  <div class="grid g3">
+    <div class="card"><h3>AI cost per call<span class="tag est">estimate</span></h3><div class="big">≈ ₹18</div><p>3-minute call × (Bolna $0.06 per min ≈ ₹5.4 at an assumed ₹90 per $, plus about ₹0.6 per min telephony).</p></div>
+    <div class="card"><h3>Human cost per call<span class="tag est">estimate</span></h3><div class="big">≈ ₹60</div><p>Low end of the published ₹40 to ₹120 per resolved contact range, chosen to be conservative.</p></div>
+    <div class="card green"><h3>Saving<span class="tag est">estimate</span></h3><div class="big">≈ ₹42 / call</div><p>₹4.2 lakh per month on 10,000 calls. About 70% lower cost per call.</p></div>
+  </div>
+  <table style="margin-top:16px">
+    <tr><th>Item</th><th>Value</th><th>Basis</th></tr>
+    <tr><td>Pilot volume</td><td>10,000 calls per month</td><td>Estimate, chosen for the pilot</td></tr>
+    <tr><td>One-time setup and integration</td><td>≈ ₹5 lakh</td><td>Estimate</td></tr>
+    <tr><td>Monthly saving</td><td>≈ ₹4.2 lakh</td><td>10,000 × ₹42</td></tr>
+    <tr><td>Payback</td><td>≈ 1.2 months</td><td>₹5 lakh ÷ ₹4.2 lakh</td></tr>
+  </table>
+  <p class="src">AI per-minute rate is Bolna's own Standard-rate display for this agent. Exchange rate, telephony rate, call length, volume and setup cost are my estimates. Human cost range is a vendor figure from <a href="https://www.caller.digital/blog/ai-voice-agent-vs-human-india-cost-roi">Caller.digital</a>. The agent's own transfers to humans add cost, so the true saving depends on the share handled end to end.</p>
+  <span class="num">8 / 10</span>
+</section>
+
+<!-- 9 RISKS -->
+<section>
+  <p class="kicker">Risks and guardrails</p>
+  <h2>Three risks, and how the agent prevents each</h2>
+  <div class="grid g3">
+    <div class="card red"><h3>1. Revealing loan data to the wrong person</h3><p>Agent says nothing about the loan until <code>verified</code> is true. Wrong details: one retry, then it ends. It never says which detail was wrong. If someone else answers, it only asks for a call-back time.</p></div>
+    <div class="card red"><h3>2. Acting without consent, or inventing facts</h3><p>A promise is recorded only after a read-back and a clear yes. "Maybe" is not a yes. It speaks only what the API returns, and never mentions penalties the API did not give.</p></div>
+    <div class="card red"><h3>3. Pressuring a borrower in distress</h3><p>No threats or blame. Job loss, hardship or dispute gets a kind line, then a simulated handoff: the agent announces the transfer and ends the call. A paid loan gets a thank-you, never a request for money.</p></div>
+  </div>
+  <p class="note" style="margin-top:16px">Designed into the prompt, not all tested yet: tool failure gets an apology and a handoff; emergencies get 112; prompt-injection attempts and OTP or PIN requests are refused.</p>
+  <span class="num">9 / 10</span>
+</section>
+
+<!-- 10 PILOT AND ASK -->
+<section>
+  <p class="kicker">Pilot and ask</p>
+  <h2>A 4-week pilot with a clear go / no-go</h2>
+  <div class="grid g2">
+    <div class="card"><h3>Plan</h3>
+      <table style="border:0">
+        <tr><td><b>Week 1</b></td><td>Connect the real loan system and agent number; shadow-listen to every call</td></tr>
+        <tr><td><b>Week 2</b></td><td>1,000 calls, one region, English and Hindi</td></tr>
+        <tr><td><b>Week 3</b></td><td>Fix from transcripts, scale to 5,000 calls</td></tr>
+        <tr><td><b>Week 4</b></td><td>10,000 calls and a head-to-head with human callers on the same segment</td></tr>
+      </table></div>
+    <div class="card blue"><h3>The number that decides</h3>
+      <p><b>Cost per successful outcome</b>, where an outcome is a recorded promise to pay or a payment link sent.</p>
+      <p><b>Go</b> if the agent's cost per outcome is at least 30% below the human baseline <i>and</i> there are zero verification breaches and fewer than 2% customer complaints.</p>
+      <p><b>No-go</b> if any loan detail is shared with an unverified person.</p></div>
+  </div>
+  <p class="lead" style="margin-top:22px"><b>The ask:</b> approve a 4-week, 10,000-call pilot on one reminder segment, with a named owner from customer support.</p>
+  <span class="num">10 / 10</span>
+</section>
+
+<script>
+  document.addEventListener('keydown',function(e){
+    var s=[].slice.call(document.querySelectorAll('section')),y=window.scrollY+10,i=0;
+    s.forEach(function(el,n){if(el.offsetTop<=y)i=n});
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();(s[i+1]||s[i]).scrollIntoView()}
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();(s[i-1]||s[i]).scrollIntoView()}
+  });
+</script>
+</body>
+</html>

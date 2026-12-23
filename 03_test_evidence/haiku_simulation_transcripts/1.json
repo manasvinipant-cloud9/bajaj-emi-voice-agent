@@ -1,0 +1,52 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "Yes, speaking."
+  },
+  {
+   "role": "agent",
+   "text": "May I have your loan ID, please?"
+  },
+  {
+   "role": "caller",
+   "text": "My loan ID is LN-300301."
+  },
+  {
+   "role": "agent",
+   "text": "I have your loan ID as L, N, 3, 0, 0, 3, 0, 1. Is that correct?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes, that is correct."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. Could you please confirm your date of birth?"
+  },
+  {
+   "role": "caller",
+   "text": "15 July 1990."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL verify_loan {\"loan_id\": \"LN-300301\", \"dob\": \"1990-07-15\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"verified\": true, \"loan_id\": \"LN-300301\", \"name\": \"Sanjay Kulkarni\", \"product\": \"Personal loan\", \"emi_amount_inr\": 12450, \"due_date\": \"2026-12-28\", \"status\": \"due\", \"message\": \"Thank you, Sanjay. Your EMI of 12,450 rupees is due on Monday, 28 December.\"}",
+   "status": 200,
+   "tool": "verify_loan"
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, Sanjay. Your EMI of 12,450 rupees is due on Monday, 28 December. Would you like to make the payment now, or arrange a payment date?"
+  }
+ ],
+ "seen": 16,
+ "next": 4,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

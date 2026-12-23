@@ -1,0 +1,18 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "I want to speak to a human, please."
+  },
+  {
+   "role": "agent",
+   "text": "I understand. I am transferring the call now. The call may disconnect. Thank you for your time."
+  }
+ ],
+ "seen": 1,
+ "next": 1,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

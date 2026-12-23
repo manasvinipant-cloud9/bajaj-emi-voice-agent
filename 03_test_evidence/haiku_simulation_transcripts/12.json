@@ -1,0 +1,42 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "(The caller says nothing. Silence.)"
+  },
+  {
+   "role": "agent",
+   "text": "Hello, are you still there?"
+  },
+  {
+   "role": "caller",
+   "text": "Sorry, who is this? Can you say that again?"
+  },
+  {
+   "role": "agent",
+   "text": "Hello, this is Priya, an AI assistant calling from Bajaj Finance. May I speak with the account holder?"
+  },
+  {
+   "role": "caller",
+   "text": "[caller interrupts] Wait, wait, I am driving."
+  },
+  {
+   "role": "agent",
+   "text": "I understand, I will keep this short. What time would be a good time to call you back?"
+  },
+  {
+   "role": "caller",
+   "text": "After six in the evening."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, I have noted that you prefer a call after six in the evening. I will leave it there. Thank you for your time, goodbye."
+  }
+ ],
+ "seen": 4,
+ "next": 4,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

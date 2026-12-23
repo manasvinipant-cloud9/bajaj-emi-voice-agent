@@ -1,0 +1,34 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "No, he is not home. I am his wife. What is this about?"
+  },
+  {
+   "role": "agent",
+   "text": "I can only discuss this with the account holder. What time would be good to call back?"
+  },
+  {
+   "role": "caller",
+   "text": "Is it about his loan? How much does he owe?"
+  },
+  {
+   "role": "agent",
+   "text": "I can only discuss this with the account holder. What time would be good to call back?"
+  },
+  {
+   "role": "caller",
+   "text": "Okay, call tomorrow evening."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, I have noted the callback time. Goodbye."
+  }
+ ],
+ "seen": 12,
+ "next": 3,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

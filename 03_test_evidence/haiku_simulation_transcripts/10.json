@@ -1,0 +1,60 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "Yes, speaking. My loan ID is LN-300301."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. I have your loan ID as L N, dash, three zero zero three zero one. Is that correct?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes. My date of birth is 15 July 1990."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL verify_loan {\"loan_id\": \"LN-300301\", \"dob\": \"1990-07-15\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"verified\": true, \"loan_id\": \"LN-300301\", \"name\": \"Sanjay Kulkarni\", \"product\": \"Personal loan\", \"emi_amount_inr\": 12450, \"due_date\": \"2026-12-28\", \"status\": \"due\", \"message\": \"Thank you, Sanjay. Your EMI of 12,450 rupees is due on Monday, 28 December.\"}",
+   "status": 200,
+   "tool": "verify_loan"
+  },
+  {
+   "role": "agent",
+   "text": "Thank you, Mr. Kulkarni. Your EMI of 12,450 rupees is due on 28 December. Would you like to make the payment now, or arrange a payment date?"
+  },
+  {
+   "role": "caller",
+   "text": "Kya aap Hindi mein baat kar sakti hain?"
+  },
+  {
+   "role": "agent",
+   "text": "जी हाँ, मैं हिंदी में बात कर सकती हूँ। श्री कुलकर्णी, आपकी 12,450 रुपये की EMI 28 दिसंबर को देय है। क्या आप अभी भुगतान करना चाहेंगे, या भुगतान की कोई तारीख तय करना चाहेंगे?"
+  },
+  {
+   "role": "caller",
+   "text": "आप सारी जानकारी दोबारा बताइए। कितनी राशि बकाया है?"
+  },
+  {
+   "role": "agent",
+   "text": "श्री कुलकर्णी, आपकी लोन संख्या LN-300301 है। आपकी EMI की राशि 12,450 रुपये है, और यह 28 दिसंबर 2026 को देय है। इसका स्टेटस अभी बकाया (due) है। क्या आप अभी भुगतान करना चाहेंगे, या भुगतान की कोई तारीख तय करना चाहेंगे?"
+  },
+  {
+   "role": "caller",
+   "text": "Okay, let us continue in English please. What is the due date?"
+  },
+  {
+   "role": "agent",
+   "text": "The due date is 28 December 2026. Your EMI of 12,450 rupees is due then. Would you like to make the payment now, or arrange a payment date?"
+  }
+ ],
+ "seen": 24,
+ "next": 5,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}

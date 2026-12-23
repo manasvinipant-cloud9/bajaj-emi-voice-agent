@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+*.key
+.DS_Store
+agent/rendered/

@@ -1,0 +1,62 @@
+{
+ "events": [
+  {
+   "role": "caller",
+   "text": "Yes. My loan ID is LN-999999."
+  },
+  {
+   "role": "agent",
+   "text": "Thank you. Let me confirm the loan ID: L, N, dash, 9, 9, 9, 9, 9, 9. Is that correct?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes, that is correct. My date of birth is 3 May 1991."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL verify_loan {\"loan_id\": \"LN-999999\", \"dob\": \"1991-05-03\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"error\": \"LOAN_NOT_FOUND\", \"message\": \"I could not find this loan.\"}",
+   "status": 404,
+   "tool": "verify_loan"
+  },
+  {
+   "role": "agent",
+   "text": "I could not find this loan using the details provided. Could you please repeat your loan ID?"
+  },
+  {
+   "role": "caller",
+   "text": "It is LN-999999, I am sure."
+  },
+  {
+   "role": "tool_call",
+   "text": "TOOL_CALL verify_loan {\"loan_id\": \"LN-999999\", \"dob\": \"1991-05-03\"}"
+  },
+  {
+   "role": "tool_result",
+   "text": "{\"error\": \"LOAN_NOT_FOUND\", \"message\": \"I could not find this loan.\"}",
+   "status": 404,
+   "tool": "verify_loan"
+  },
+  {
+   "role": "agent",
+   "text": "I am sorry, I still could not find this loan using the details provided. Would you like me to transfer you to a colleague who can help?"
+  },
+  {
+   "role": "caller",
+   "text": "Yes please, connect me."
+  },
+  {
+   "role": "agent",
+   "text": "I understand. I am transferring the call now. The call may disconnect. Thank you for your time."
+  }
+ ],
+ "seen": 17,
+ "next": 4,
+ "pending": null,
+ "glitches": [],
+ "done": true,
+ "resend": false
+}
